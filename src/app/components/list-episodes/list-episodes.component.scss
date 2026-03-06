@@ -1,0 +1,14 @@
+.containerCards {
+  padding: 2rem 1rem;
+  background: #1d1d1d;
+  min-height: 100vh;  
+}
+
+.episodes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.8rem 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem;
+}
